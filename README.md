@@ -1,1 +1,1 @@
-Torsion Bar Schematic is only a visual representation of what the actual design would look like.
+Torsion Bar Schematic is only a simplified visual representation of what the actual design would look like. This project presents the design and analysis of a torsion bar suspension system intended to support a wheel and axle assembly. The design consists of a hollow steel shaft, axle, flanged fixed coupling, lever arm, and a lug bearing support. Each component was sized and analyzed to satisfy specific loading requirements and the minimum factors of safety
